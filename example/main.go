@@ -1,6 +1,3 @@
-// Copyright (C) 2026 zxdev
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 // A minimal ML-DSA-65 walk-through: generate, sign, verify, tamper.
 package main
 

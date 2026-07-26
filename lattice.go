@@ -1,6 +1,3 @@
-// Copyright (C) 2026 zxdev
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 // Package lattice implements the ML-DSA-65 lattice signature scheme of NIST
 // FIPS 204 (the standardized Dilithium) in pure Go, using only the standard
 // library.

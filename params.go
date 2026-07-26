@@ -1,6 +1,3 @@
-// Copyright (C) 2026 zxdev
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 package lattice
 
 // ML-DSA-65 parameter set (FIPS 204, Table 1). This package implements the one

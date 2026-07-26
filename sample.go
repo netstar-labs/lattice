@@ -1,6 +1,3 @@
-// Copyright (C) 2026 zxdev
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 package lattice
 
 // Sampling: every polynomial in ML-DSA that isn't computed is squeezed out of

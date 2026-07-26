@@ -1,6 +1,3 @@
-// Copyright (C) 2026 zxdev
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 package lattice
 
 // The number-theoretic transform over Zq[x]/(x^256+1) (FIPS 204 §7.5).

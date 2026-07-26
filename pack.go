@@ -1,6 +1,3 @@
-// Copyright (C) 2026 zxdev
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 package lattice
 
 // Bit-packing (FIPS 204 §7.1). Every codec here is the same move at a

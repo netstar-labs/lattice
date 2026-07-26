@@ -80,4 +80,4 @@ A runnable demo lives in [example/](example/): `go run ./example`.
 
 ## License
 
-GPL-3.0-or-later. See [LICENSE](LICENSE).
+Licensed under the Apache License, Version 2.0 — see [LICENSE](LICENSE).

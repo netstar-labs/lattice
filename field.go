@@ -1,6 +1,3 @@
-// Copyright (C) 2026 zxdev
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 package lattice
 
 // Arithmetic mod q and the rounding/hint machinery of FIPS 204 §7.4.
